@@ -26,4 +26,4 @@ EXPOSE 8000
 # The entrypoint starts as root only long enough to chown mounted volumes, then
 # runs the app as the unprivileged appuser via gosu.
 ENTRYPOINT ["/app/docker-entrypoint.sh"]
-CMD ["gosu", "appuser", "sh", "-c", "exec gunicorn --bind 0.0.0.0:${PORT:-8000} --workers 2 --threads 4 --timeout 180 --access-logfile - wsgi:app"]
+CMD ["gosu", "appuser", "sh", "-c", "exec gunicorn --bind 0.0.0.0:${PORT:-8000} --workers ${WEB_CONCURRENCY:-1} --threads ${WEB_THREADS:-8} --timeout 180 --access-logfile - wsgi:app"]
