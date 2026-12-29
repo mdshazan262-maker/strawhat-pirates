@@ -8,6 +8,8 @@ This project has a React/Vite frontend and a Flask backend that stores data in S
 - **Backend** (Flask API + SQLite + uploads) → **Render / Railway / a VPS** with a persistent disk
 
 > Want everything **free with no credit card**? Use **[`FREE_DEPLOY.md`](FREE_DEPLOY.md)**: Railway Free for the backend (0.5 GB persistent volume, $5 monthly usage credit) + Vercel Hobby for the frontend. Render's persistent disk requires a paid instance.
+>
+> Want **everything on Render** instead? See **[`RENDER_DEPLOY.md`](RENDER_DEPLOY.md)** (Render Web Service backend + Render Static Site frontend; free demo or Starter $7/mo + disk for persistent data).
 
 Vercel Functions are serverless: their filesystem is read-only except `/tmp` and is wiped between cold starts/instances. A full backend on Vercel would lose the SQLite database, admin accounts, uploaded media and backups, and OAuth state would not be reliable across instances. Putting only the frontend on Vercel and keeping the backend on a persistent-disk host avoids all of that.
 
