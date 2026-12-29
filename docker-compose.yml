@@ -1,0 +1,27 @@
+services:
+  backend:
+    build: ./backend
+    container_name: strawhat-backend
+    env_file: .env
+    environment:
+      DATABASE_PATH: /data/strawhat.db
+      UPLOAD_DIR: /data/uploads
+      BACKUP_DIR: /data/backups
+    volumes:
+      - strawhat-data:/data
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: strawhat-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  strawhat-data:
