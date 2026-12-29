@@ -5,6 +5,7 @@ This repository contains:
 - `backend/` — Flask API with SQLite storage, uploads, authentication, revisions, backups, and GitHub OAuth support.
 - `frontend/` — React 19 + Vite + TypeScript public site and admin CMS.
 - `docker-compose.yml` — production-style deployment with Nginx.
+- `VERCEL_DEPLOY.md` — step-by-step Vercel frontend + persistent backend deployment guide.
 
 ## Quick start (local development)
 

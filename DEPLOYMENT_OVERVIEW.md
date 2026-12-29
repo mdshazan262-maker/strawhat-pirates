@@ -46,6 +46,10 @@ In Google Cloud Console create an **OAuth 2.0 Web application** and add the exac
 - Backend API: `http://127.0.0.1:8000`
 - Existing local admin accounts (development only): password `Strawhat@2026!` for `mdshazan464@gmail.com`, `kunalthakur7523@gmail.com`, `admin1@strawhatpirates.example`, `admin2@strawhatpirates.example`.
 
+## Vercel + backend host deployment
+
+See [`VERCEL_DEPLOY.md`](VERCEL_DEPLOY.md) for the recommended setup: frontend on Vercel, Flask backend on Render/Railway/VPS with a persistent disk for SQLite and uploads, proxied through `frontend/vercel.json` rewrites.
+
 ## Production deployment (Docker)
 
 On a host with Docker/Docker Compose:
