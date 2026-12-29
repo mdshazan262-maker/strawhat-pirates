@@ -1,0 +1,12 @@
+.git
+.github
+frontend
+screenshots
+*.log
+.env
+.env.*
+backend/.venv
+backend/storage
+backend/.pytest_cache
+backend/**/__pycache__
+backend/tests

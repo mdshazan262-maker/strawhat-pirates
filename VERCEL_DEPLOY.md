@@ -18,7 +18,7 @@ The repo already contains a production `backend/Dockerfile` (Gunicorn + volume p
 1. Go to [Render](https://dashboard.render.com) → **New +** → **Web Service**.
 2. Connect the GitHub repo `mdshazan262-maker/strawhat-pirates`.
 3. Configure:
-   - **Root Directory:** `backend`
+   - **Root Directory:** `backend` — or leave it blank. The repo has both `backend/Dockerfile` and a root `Dockerfile` (for Render's default settings), so either works.
    - **Runtime:** Docker (auto-detected)
    - **Instance Type:** Starter (persistent disks require a paid instance; free instances cannot attach a disk)
    - **Health Check Path:** `/health`
